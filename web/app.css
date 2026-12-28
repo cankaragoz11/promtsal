@@ -60,6 +60,16 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .caret { position: absolute; left: -8px; bottom: -11px; width: 15px; height: 10px; fill: none; stroke: var(--pencil); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .tag { margin: 0; color: var(--muted); flex: 1 1 260px; text-wrap: pretty; }
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+/* On a phone: name and language on one line, the three buttons on another, so the prompt starts higher up */
+@media (max-width: 520px) {
+  .top { position: relative; gap: 12px; margin-bottom: 16px; }
+  .wordmark { flex: 1 0 100%; font-size: 28px; line-height: 44px; }
+  .tag { flex: 1 0 100%; font-size: 14px; line-height: 1.4; }
+  .nav { flex: 1 0 100%; flex-wrap: nowrap; gap: 6px; }
+  .top .nav .btn { flex: 1 1 auto; padding-inline: 8px; white-space: nowrap; }
+  .nav .seg { position: absolute; top: 0; right: 0; flex-wrap: nowrap; }
+}
+@media (max-width: 350px) { .top .nav .btn { padding-inline: 5px; font-size: 13px; } }
 .notice { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 12px 14px; margin: 0 0 18px; font-size: 14px; }
 
 /* desk */

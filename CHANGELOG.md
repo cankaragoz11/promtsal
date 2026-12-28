@@ -4,6 +4,9 @@ All notable changes to Promtsal. The live site is always the latest `main`: http
 
 ## Unreleased
 
+### Changed
+- **On a phone** the header is shorter: the language choice sits next to the name and the three buttons share one line, so your prompt starts higher up.
+
 ## 1.6.0 - 2026-12-25
 
 ### Added
